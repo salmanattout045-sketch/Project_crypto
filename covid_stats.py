@@ -30,7 +30,7 @@ def get_data():
 
     if not data:
         print("no data to get")
-        return
+        return []
     countries=[]
     for c in data:
 
@@ -53,7 +53,7 @@ def show_data(countries):
 
     if not countries:
         print("no data to show")
-        return
+        return []
     for c in countries:
         print(c.country,c.cases)
 
@@ -62,6 +62,7 @@ def show_data(countries):
 def csv_data(countries):
     if not countries:
         print("no data to show in csv file")
+        return []
     try:
         with open("covid_data.csv","w",newline="",encoding="utf-8") as csvfile:
             writer=csv.writer(csvfile)
@@ -80,6 +81,7 @@ def main():
     countries = get_data()
     if not countries:
         print("no data to show")
+        return []
     countries.sort(reverse=True)
     top_countries = countries[:5]
     show_data(top_countries)
