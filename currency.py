@@ -3,6 +3,7 @@ import csv
 from datetime import datetime
 
 
+
 class Currency_Bot:
     def __init__(self, base="EUR"):
         self.base = base
