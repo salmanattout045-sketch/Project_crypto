@@ -1,0 +1,112 @@
+[
+    {
+        "date": "2026-02-17-08-18-51",
+        "city": "Belgrad",
+        "temperature": 2.55,
+        "description": "overcast clouds",
+        "feels_like": -1.8,
+        "humidity": 91,
+        "sunrise": 1771306577,
+        "sunset": 1771344499
+    },
+    {
+        "date": "2026-02-17-08-22-04",
+        "city": "Belgrad",
+        "temperature": 2.55,
+        "description": "overcast clouds",
+        "feels_like": -1.8,
+        "humidity": 91,
+        "sunrise": 1771306577,
+        "sunset": 1771344499
+    },
+    {
+        "date": "2026-02-17-08-22-30",
+        "city": "Brussels",
+        "temperature": 3.93,
+        "description": "broken clouds",
+        "feels_like": -0.74,
+        "humidity": 87,
+        "sunrise": 1771311109,
+        "sunset": 1771347703
+    },
+    {
+        "date": "2026-02-17-08-23-45",
+        "city": "Paris",
+        "temperature": 5.85,
+        "description": "light intensity drizzle",
+        "feels_like": 2.11,
+        "humidity": 91,
+        "sunrise": 1771311350,
+        "sunset": 1771348422
+    },
+    {
+        "date": "2026-02-17-08-25-38",
+        "city": "Paris",
+        "temperature": 5.85,
+        "description": "light intensity drizzle",
+        "feels_like": 2.11,
+        "humidity": 91,
+        "sunrise": 1771311350,
+        "sunset": 1771348422
+    },
+    {
+        "date": "2026-02-18-07-07-30",
+        "city": "Paris",
+        "temperature": 3.43,
+        "description": "overcast clouds",
+        "feels_like": -1.38,
+        "humidity": 95,
+        "sunrise": 1771397643,
+        "sunset": 1771434921
+    },
+    {
+        "date": "2026-02-18-07-07-40",
+        "city": "Paris",
+        "temperature": 3.43,
+        "description": "overcast clouds",
+        "feels_like": -1.38,
+        "humidity": 95,
+        "sunrise": 1771397643,
+        "sunset": 1771434921
+    },
+    {
+        "date": "2026-02-18-07-07-41",
+        "city": "Paris",
+        "temperature": 3.43,
+        "description": "overcast clouds",
+        "feels_like": -1.38,
+        "humidity": 95,
+        "sunrise": 1771397643,
+        "sunset": 1771434921
+    },
+    {
+        "date": "2026-02-18-07-14-34",
+        "city": "Paris",
+        "temperature": 3.44,
+        "description": "mist",
+        "feels_like": -1.37,
+        "humidity": 96,
+        "sunrise": 1771397643,
+        "sunset": 1771434921
+    },
+    {
+        "date": "2026-02-18-07-16-46",
+        "city": "Berlin",
+        "temperature": -2.6,
+        "description": "overcast clouds",
+        "feels_like": -6.3,
+        "humidity": 86,
+        "sunrise": 1771395432,
+        "sunset": 1771431822
+    },
+    {
+        "date": "2026-02-18-07-17-05",
+        "city": "Lisbon",
+        "temperature": 11.94,
+        "description": "scattered clouds",
+        "feels_like": 11.44,
+        "humidity": 86,
+        "sunrise": 1771399456,
+        "sunset": 1771438618
+    }
+]

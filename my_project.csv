@@ -1,0 +1,5 @@
+date,city,temperature,description,feels_like,humidity,sunrise,sunset
+2026-02-17-08-22-04,Belgrad,2.55,overcast clouds,-1.8,91,1771306577,1771344499
+2026-02-18-07-14-34,Paris,3.44,mist,-1.37,96,1771397643,1771434921
+2026-02-18-07-16-46,Berlin,-2.6,overcast clouds,-6.3,86,1771395432,1771431822
+2026-02-18-07-17-05,Lisbon,11.94,scattered clouds,11.44,86,1771399456,1771438618
