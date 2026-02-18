@@ -146,6 +146,8 @@ class Project:
                     server.login(sender,password)
                     server.send_message(msg)
                     print("Email sent successfully!")
+                    print("how are you")
+                    print("practise branch")
             except smtplib.SMTPAuthenticationError:
                 print("Authentication error")
 
