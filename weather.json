@@ -108,5 +108,325 @@
         "humidity": 86,
         "sunrise": 1771399456,
         "sunset": 1771438618
+    },
+    {
+        "date": "2026-02-18-09-32-58",
+        "city": "Lisbon",
+        "temperature": 13.02,
+        "description": "few clouds",
+        "feels_like": 12.65,
+        "humidity": 87,
+        "sunrise": 1771399456,
+        "sunset": 1771438618
+    },
+    {
+        "date": "2026-02-18-09-41-41",
+        "city": "Lisbon",
+        "temperature": 13.02,
+        "description": "few clouds",
+        "feels_like": 12.65,
+        "humidity": 87,
+        "sunrise": 1771399456,
+        "sunset": 1771438618
+    },
+    {
+        "date": "2026-02-18-13-30-31",
+        "city": "Lisbon",
+        "temperature": 14.32,
+        "description": "broken clouds",
+        "feels_like": 14.16,
+        "humidity": 90,
+        "sunrise": 1771399456,
+        "sunset": 1771438618
+    },
+    {
+        "date": "2026-02-18-13-51-52",
+        "city": "Lisbon",
+        "temperature": 14.32,
+        "description": "broken clouds",
+        "feels_like": 14.16,
+        "humidity": 90,
+        "sunrise": 1771399456,
+        "sunset": 1771438618
+    },
+    {
+        "date": "2026-02-18-16-17-11",
+        "city": "Lisbon",
+        "temperature": 14.93,
+        "description": "mist",
+        "feels_like": 14.91,
+        "humidity": 93,
+        "sunrise": 1771399456,
+        "sunset": 1771438618
+    },
+    {
+        "date": "2026-02-18-16-17-47",
+        "city": "London",
+        "temperature": 5.46,
+        "description": "overcast clouds",
+        "feels_like": 0.12,
+        "humidity": 72,
+        "sunrise": 1771398547,
+        "sunset": 1771435204
+    },
+    {
+        "date": "2026-02-19-08-58-40",
+        "city": "Lisbon",
+        "temperature": 9.98,
+        "description": "broken clouds",
+        "feels_like": 8.44,
+        "humidity": 80,
+        "sunrise": 1771485780,
+        "sunset": 1771525085
+    },
+    {
+        "date": "2026-02-19-09-17-07",
+        "city": "Lisbon",
+        "temperature": 10.66,
+        "description": "broken clouds",
+        "feels_like": 9.87,
+        "humidity": 80,
+        "sunrise": 1771485780,
+        "sunset": 1771525085
+    },
+    {
+        "date": "2026-02-19-09-18-24",
+        "city": "Lisbon",
+        "temperature": 10.66,
+        "description": "broken clouds",
+        "feels_like": 9.87,
+        "humidity": 80,
+        "sunrise": 1771485780,
+        "sunset": 1771525085
+    },
+    {
+        "date": "2026-02-19-09-25-17",
+        "city": "Lisbon",
+        "temperature": 10.66,
+        "description": "broken clouds",
+        "feels_like": 9.87,
+        "humidity": 80,
+        "sunrise": 1771485780,
+        "sunset": 1771525085
+    },
+    {
+        "date": "2026-02-19-09-26-26",
+        "city": "Krak\u00f3w",
+        "temperature": -1.15,
+        "description": "mist",
+        "feels_like": -4.96,
+        "humidity": 42,
+        "sunrise": 1771479859,
+        "sunset": 1771517063
+    },
+    {
+        "date": "2026-02-19-09-33-39",
+        "city": "Krak\u00f3w",
+        "temperature": -1.15,
+        "description": "mist",
+        "feels_like": -4.96,
+        "humidity": 42,
+        "sunrise": 1771479859,
+        "sunset": 1771517063
+    },
+    {
+        "date": "2026-02-19-13-06-10",
+        "city": "Krak\u00f3w",
+        "temperature": 0.51,
+        "description": "few clouds",
+        "feels_like": -4.06,
+        "humidity": 39,
+        "sunrise": 1771479859,
+        "sunset": 1771517063
+    },
+    {
+        "date": "2026-02-19-16-51-50",
+        "city": "Krak\u00f3w",
+        "temperature": -0.71,
+        "description": "broken clouds",
+        "feels_like": -5.24,
+        "humidity": 56,
+        "sunrise": 1771479859,
+        "sunset": 1771517063
+    },
+    {
+        "date": "2026-02-19-17-55-50",
+        "city": "Krak\u00f3w",
+        "temperature": -0.82,
+        "description": "overcast clouds",
+        "feels_like": -5.38,
+        "humidity": 57,
+        "sunrise": 1771479859,
+        "sunset": 1771517063
+    },
+    {
+        "date": "2026-02-19-18-05-39",
+        "city": "Krak\u00f3w",
+        "temperature": -0.82,
+        "description": "overcast clouds",
+        "feels_like": -5.38,
+        "humidity": 57,
+        "sunrise": 1771479859,
+        "sunset": 1771517063
+    },
+    {
+        "date": "2026-02-19-18-16-36",
+        "city": "Krak\u00f3w",
+        "temperature": -0.82,
+        "description": "overcast clouds",
+        "feels_like": -5.71,
+        "humidity": 57,
+        "sunrise": 1771479859,
+        "sunset": 1771517063
+    },
+    {
+        "date": "2026-02-19-18-17-58",
+        "city": "Krak\u00f3w",
+        "temperature": -0.82,
+        "description": "overcast clouds",
+        "feels_like": -5.71,
+        "humidity": 57,
+        "sunrise": 1771479859,
+        "sunset": 1771517063
+    },
+    {
+        "date": "2026-02-19-18-21-44",
+        "city": "Krak\u00f3w",
+        "temperature": -0.82,
+        "description": "overcast clouds",
+        "feels_like": -5.71,
+        "humidity": 57,
+        "sunrise": 1771479859,
+        "sunset": 1771517063
+    },
+    {
+        "date": "2026-02-20-07-55-59",
+        "city": "Lisbon",
+        "temperature": 8.46,
+        "description": "clear sky",
+        "feels_like": 6.61,
+        "humidity": 86,
+        "sunrise": 1771572102,
+        "sunset": 1771611551
+    },
+    {
+        "date": "2026-02-20-08-09-30",
+        "city": "Lisbon",
+        "temperature": 8.32,
+        "description": "clear sky",
+        "feels_like": 6.44,
+        "humidity": 87,
+        "sunrise": 1771572102,
+        "sunset": 1771611551
+    },
+    {
+        "date": "2026-02-20-08-22-18",
+        "city": "Lisbon",
+        "temperature": 8.7,
+        "description": "clear sky",
+        "feels_like": 6.35,
+        "humidity": 84,
+        "sunrise": 1771572102,
+        "sunset": 1771611551
+    },
+    {
+        "date": "2026-02-20-08-28-28",
+        "city": "Lisbon",
+        "temperature": 8.7,
+        "description": "clear sky",
+        "feels_like": 6.35,
+        "humidity": 84,
+        "sunrise": 1771572102,
+        "sunset": 1771611551
+    },
+    {
+        "date": "2026-02-20-16-44-53",
+        "city": "Lisbon",
+        "temperature": 16.38,
+        "description": "clear sky",
+        "feels_like": 15.69,
+        "humidity": 62,
+        "sunrise": 1771572102,
+        "sunset": 1771611551
+    },
+    {
+        "date": "2026-02-20-16-45-10",
+        "city": "Lisbon",
+        "temperature": 16.38,
+        "description": "clear sky",
+        "feels_like": 15.69,
+        "humidity": 62,
+        "sunrise": 1771572102,
+        "sunset": 1771611551
+    },
+    {
+        "date": "2026-02-20-16-45-37",
+        "city": "Lisbon",
+        "temperature": 16.38,
+        "description": "clear sky",
+        "feels_like": 15.69,
+        "humidity": 62,
+        "sunrise": 1771572102,
+        "sunset": 1771611551
+    },
+    {
+        "date": "2026-02-21-10-12-46",
+        "city": "Lisbon",
+        "temperature": 9.74,
+        "description": "clear sky",
+        "feels_like": 9.31,
+        "humidity": 82,
+        "sunrise": 1771658424,
+        "sunset": 1771698017
+    },
+    {
+        "date": "2026-02-21-10-42-14",
+        "city": "city",
+        "temperature": 22.14,
+        "description": "clear sky",
+        "feels_like": 22.16,
+        "humidity": 67,
+        "sunrise": 1771616539,
+        "sunset": 1771663941
+    },
+    {
+        "date": "2026-02-21-10-42-48",
+        "city": "paris",
+        "temperature": 12.24,
+        "description": "overcast clouds",
+        "feels_like": 11.74,
+        "humidity": 85,
+        "sunrise": 1771656515,
+        "sunset": 1771694415
+    },
+    {
+        "date": "2026-02-21-11-16-29",
+        "city": "brussels",
+        "temperature": 8.68,
+        "description": "drizzle rain",
+        "feels_like": 7.21,
+        "humidity": 95,
+        "sunrise": 1771656242,
+        "sunset": 1771693728
+    },
+    {
+        "date": "2026-02-21-14-18-51",
+        "city": "moscow",
+        "temperature": -0.63,
+        "description": "clear sky",
+        "feels_like": -5.64,
+        "humidity": 68,
+        "sunrise": 1771648866,
+        "sunset": 1771685137
+    },
+    {
+        "date": "2026-02-21-14-20-44",
+        "city": "ottawa",
+        "temperature": -5.57,
+        "description": "overcast clouds",
+        "feels_like": -10.78,
+        "humidity": 75,
+        "sunrise": 1771674904,
+        "sunset": 1771713485
     }
 ]

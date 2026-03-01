@@ -1,3 +1,5 @@
+import os
+
 import requests
 import csv
 
@@ -64,12 +66,20 @@ def csv_data(countries):
         print("no data to show in csv file")
         return []
     try:
+        file_exists=os.path.isfile("covid_data.csv")
         with open("covid_data.csv","w",newline="",encoding="utf-8") as csvfile:
-            writer=csv.writer(csvfile)
-            writer.writerow(["country","cases","today_cases","deaths","today_deaths","population"])
-
+            writer= csv.DictWriter(csvfile,fieldnames=["country","cases","todayCases","deaths","todayDeaths","population"])
+            if not file_exists:
+                writer.writeheader()
             for c in countries:
-                writer.writerow([c.country,c.cases,c.today_cases,c.deaths,c.today_deaths,c.population])
+                writer.writerow({
+                    "country":c.country,
+                    "cases":c.cases,
+                    "todayCases":c.today_cases,
+                    "deaths":c.deaths,
+                    "todayDeaths":c.today_deaths,
+                    "population":c.population
+                })
 
     except IOError as e:
         print("cant open covid_data.csv",e)
